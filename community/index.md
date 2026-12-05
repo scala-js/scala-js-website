@@ -66,6 +66,7 @@ Here you go:
   written in Scala, not the front end)
 - [MiniJava compiler](http://oxnrtr.de/mj) which originally targeted amd64, but received an AST interpreter to run in the browser.
 - [FlowRun](https://flowrun.io/), a web app for creating and running flowcharts
+- [ChessKinetics](https://chesskinetics.com/), a browser-based chess puzzle trainer built with Scala.js and Tyrian, with client-side Stockfish 18 and Maia 2 analysis.
 
 ## Open Source Scala.js projects
 
